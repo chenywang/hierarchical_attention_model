@@ -1,3 +1,5 @@
+
+
 # hierarchical-attention-model
 hierarchical attention model
 
@@ -11,7 +13,7 @@ To prepare the data:
 
 1. pretrain word embeddings and data
 
-```python preprocess```
+```python preprocess.py```
 
 (By default, the embedding size is 100.)
 
